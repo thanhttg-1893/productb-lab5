@@ -1,0 +1,2220 @@
+[
+ {
+  "key": "E01",
+  "type": "epic",
+  "epic": "E01",
+  "parent": null,
+  "title": "[E01] Nền tảng, xác thực & phân quyền",
+  "owner": "BE1",
+  "labels": [
+   "epic"
+  ],
+  "hours": 0,
+  "spec": "FG-00"
+ },
+ {
+  "key": "E02",
+  "type": "epic",
+  "epic": "E02",
+  "parent": null,
+  "title": "[E02] Master & phiên bản chính sách",
+  "owner": "BE2",
+  "labels": [
+   "epic"
+  ],
+  "hours": 0,
+  "spec": "FG-01"
+ },
+ {
+  "key": "E03",
+  "type": "epic",
+  "epic": "E03",
+  "parent": null,
+  "title": "[E03] Nhập hàng (kiểm hàng nhập)",
+  "owner": "BE1",
+  "labels": [
+   "epic"
+  ],
+  "hours": 0,
+  "spec": "FG-02"
+ },
+ {
+  "key": "E04",
+  "type": "epic",
+  "epic": "E04",
+  "parent": null,
+  "title": "[E04] Tồn kho & 3 dải nhiệt",
+  "owner": "BE2",
+  "labels": [
+   "epic"
+  ],
+  "hours": 0,
+  "spec": "FG-03"
+ },
+ {
+  "key": "E05",
+  "type": "epic",
+  "epic": "E05",
+  "parent": null,
+  "title": "[E05] Hạn dùng & phân bổ (日付逆転)",
+  "owner": "BE1",
+  "labels": [
+   "epic"
+  ],
+  "hours": 0,
+  "spec": "FG-04"
+ },
+ {
+  "key": "E06",
+  "type": "epic",
+  "epic": "E06",
+  "parent": null,
+  "title": "[E06] Xuất hàng (kiểm hàng xuất)",
+  "owner": "BE2",
+  "labels": [
+   "epic"
+  ],
+  "hours": 0,
+  "spec": "FG-05"
+ },
+ {
+  "key": "E07",
+  "type": "epic",
+  "epic": "E07",
+  "parent": null,
+  "title": "[E07] Giao hàng & POD (app tài xế)",
+  "owner": "FE1",
+  "labels": [
+   "epic"
+  ],
+  "hours": 0,
+  "spec": "FG-06"
+ },
+ {
+  "key": "E08",
+  "type": "epic",
+  "epic": "E08",
+  "parent": null,
+  "title": "[E08] Lập tuyến & giới hạn giờ lái xe tải 2024",
+  "owner": "BE2",
+  "labels": [
+   "epic",
+   "driver-hours-2024"
+  ],
+  "hours": 0,
+  "spec": "FG-07"
+ },
+ {
+  "key": "E09",
+  "type": "epic",
+  "epic": "E09",
+  "parent": null,
+  "title": "[E09] Nhiệt độ & HACCP",
+  "owner": "BE1",
+  "labels": [
+   "epic"
+  ],
+  "hours": 0,
+  "spec": "FG-08"
+ },
+ {
+  "key": "E10",
+  "type": "epic",
+  "epic": "E10",
+  "parent": null,
+  "title": "[E10] Truy xuất & thu hồi",
+  "owner": "BE2",
+  "labels": [
+   "epic"
+  ],
+  "hours": 0,
+  "spec": "FG-09"
+ },
+ {
+  "key": "E11",
+  "type": "epic",
+  "epic": "E11",
+  "parent": null,
+  "title": "[E11] Báo cáo & kiểm toán",
+  "owner": "FE1",
+  "labels": [
+   "epic"
+  ],
+  "hours": 0,
+  "spec": "FG-10"
+ },
+ {
+  "key": "E12",
+  "type": "epic",
+  "epic": "E12",
+  "parent": null,
+  "title": "[E12] Tích hợp & lưu trữ",
+  "owner": "BE1",
+  "labels": [
+   "epic"
+  ],
+  "hours": 0,
+  "spec": "FG-11"
+ },
+ {
+  "key": "E13",
+  "type": "epic",
+  "epic": "E13",
+  "parent": null,
+  "title": "[E13] Di chuyển dữ liệu",
+  "owner": "BE2",
+  "labels": [
+   "epic"
+  ],
+  "hours": 0,
+  "spec": "FG-12"
+ },
+ {
+  "key": "E14",
+  "type": "epic",
+  "epic": "E14",
+  "parent": null,
+  "title": "[E14] NFR, kiểm thử & vận hành",
+  "owner": "QA1",
+  "labels": [
+   "epic"
+  ],
+  "hours": 0,
+  "spec": "—"
+ },
+ {
+  "key": "F-COM-01",
+  "type": "issue",
+  "epic": "E01",
+  "parent": "E01",
+  "title": "[F-COM-01] Đăng nhập SSO, MFA, xác thực thiết bị tài xế",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 42,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "IF-IDP-01, NFR-SEC-01"
+ },
+ {
+  "key": "F-COM-01.1",
+  "type": "sub",
+  "epic": "E01",
+  "parent": "F-COM-01",
+  "title": "[F-COM-01.1] Tách thông báo lỗi đăng nhập MSG-AUTH-001/002/003",
+  "owner": "FE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 4,
+  "spec": "F-COM-01"
+ },
+ {
+  "key": "F-COM-01.2",
+  "type": "sub",
+  "epic": "E01",
+  "parent": "F-COM-01",
+  "title": "[F-COM-01.2] Đăng nhập SSO OIDC + ánh xạ nhóm IdP → role",
+  "owner": "BE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 24,
+  "spec": "F-COM-01"
+ },
+ {
+  "key": "F-COM-01.3",
+  "type": "sub",
+  "epic": "E01",
+  "parent": "F-COM-01",
+  "title": "[F-COM-01.3] MFA cho admin/qa",
+  "owner": "BE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 8,
+  "spec": "F-COM-01"
+ },
+ {
+  "key": "F-COM-01.4",
+  "type": "sub",
+  "epic": "E01",
+  "parent": "F-COM-01",
+  "title": "[F-COM-01.4] Test E2E middleware chặn trang và API (401)",
+  "owner": "QA1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 6,
+  "spec": "F-COM-01"
+ },
+ {
+  "key": "F-COM-02",
+  "type": "issue",
+  "epic": "E01",
+  "parent": "E01",
+  "title": "[F-COM-02] Phân quyền RBAC & tách người lập/người duyệt",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 56,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "NFR-SEC-02"
+ },
+ {
+  "key": "F-COM-02.1",
+  "type": "sub",
+  "epic": "E01",
+  "parent": "F-COM-02",
+  "title": "[F-COM-02.1] Ma trận quyền 7 role ở tầng API",
+  "owner": "BE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 16,
+  "spec": "F-COM-02"
+ },
+ {
+  "key": "F-COM-02.2",
+  "type": "sub",
+  "epic": "E01",
+  "parent": "F-COM-02",
+  "title": "[F-COM-02.2] RLS theo role (thay policy authenticated-all)",
+  "owner": "BE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 16,
+  "spec": "F-COM-02"
+ },
+ {
+  "key": "F-COM-02.3",
+  "type": "sub",
+  "epic": "E01",
+  "parent": "F-COM-02",
+  "title": "[F-COM-02.3] Màn hình quản trị người dùng và role (SCR-ADM-01)",
+  "owner": "FE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 16,
+  "spec": "F-COM-02"
+ },
+ {
+  "key": "F-COM-02.4",
+  "type": "sub",
+  "epic": "E01",
+  "parent": "F-COM-02",
+  "title": "[F-COM-02.4] Test phân quyền theo bảng mục 6 của 8 screen spec",
+  "owner": "QA1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 8,
+  "spec": "F-COM-02"
+ },
+ {
+  "key": "F-COM-03",
+  "type": "issue",
+  "epic": "E01",
+  "parent": "E01",
+  "title": "[F-COM-03] Phiên ngắn & tự khoá cho thiết bị dùng chung ở cửa kho",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "NFR-SEC-02"
+ },
+ {
+  "key": "F-COM-04",
+  "type": "issue",
+  "epic": "E01",
+  "parent": "E01",
+  "title": "[F-COM-04] Nhật ký sự kiện chỉ-ghi-thêm (append-only) & correlation ID",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 38,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": true,
+  "spec": "NFR-AUD-01, NFR-OPS-01"
+ },
+ {
+  "key": "F-COM-05",
+  "type": "issue",
+  "epic": "E01",
+  "parent": "E01",
+  "title": "[F-COM-05] Thông báo qua mail relay có hàng đợi retry",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "IF-MAIL-01"
+ },
+ {
+  "key": "F-COM-06",
+  "type": "issue",
+  "epic": "E01",
+  "parent": "E01",
+  "title": "[F-COM-06] Khung UI tiếng Nhật, JST, WCAG 2.2 AA",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "NFR-LOC-01, NFR-ACC-01"
+ },
+ {
+  "key": "F-COM-07",
+  "type": "issue",
+  "epic": "E01",
+  "parent": "E01",
+  "title": "[F-COM-07] Khung idempotency cho thao tác retry",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "FR-REC-04, D2"
+ },
+ {
+  "key": "F-MST-01",
+  "type": "issue",
+  "epic": "E02",
+  "parent": "E02",
+  "title": "[F-MST-01] Quản lý SKU master",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "DR-MST-01, BR-EXP-01"
+ },
+ {
+  "key": "F-MST-02",
+  "type": "issue",
+  "epic": "E02",
+  "parent": "E02",
+  "title": "[F-MST-02] Quản lý khách hàng & hợp đồng khách-SKU",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 36,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "R-04, BR-DELWIN-01, BR-POD-01"
+ },
+ {
+  "key": "F-MST-02.1",
+  "type": "sub",
+  "epic": "E02",
+  "parent": "F-MST-02",
+  "title": "[F-MST-02.1] Quy tắc cửa sổ giao có ngày hiệu lực",
+  "owner": "BE2",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 16,
+  "spec": "F-MST-02"
+ },
+ {
+  "key": "F-MST-02.2",
+  "type": "sub",
+  "epic": "E02",
+  "parent": "F-MST-02",
+  "title": "[F-MST-02.2] Ma trận bằng chứng POD theo hợp đồng (chờ Q14)",
+  "owner": "BE2",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 16,
+  "spec": "F-MST-02"
+ },
+ {
+  "key": "F-MST-02.3",
+  "type": "sub",
+  "epic": "E02",
+  "parent": "F-MST-02",
+  "title": "[F-MST-02.3] Khoá dropdown theo role trên SCR-MST-02",
+  "owner": "FE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 4,
+  "spec": "F-MST-02"
+ },
+ {
+  "key": "F-MST-03",
+  "type": "issue",
+  "epic": "E02",
+  "parent": "E02",
+  "title": "[F-MST-03] Quản lý nhà cung cấp",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 24,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "S",
+  "lab1h": 24,
+  "proto": false,
+  "spec": "DR-MST-01"
+ },
+ {
+  "key": "F-MST-04",
+  "type": "issue",
+  "epic": "E02",
+  "parent": "E02",
+  "title": "[F-MST-04] Quản lý vị trí kho (zone/vị trí/-Q)",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "DR-MST-01, FR-INV-01, R-01"
+ },
+ {
+  "key": "F-MST-05",
+  "type": "issue",
+  "epic": "E02",
+  "parent": "E02",
+  "title": "[F-MST-05] Quản lý thiết bị (logger, thiết bị kho)",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 24,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "S",
+  "lab1h": 24,
+  "proto": false,
+  "spec": "DR-MST-01"
+ },
+ {
+  "key": "F-MST-06",
+  "type": "issue",
+  "epic": "E02",
+  "parent": "E02",
+  "title": "[F-MST-06] Quản lý xe & hồ sơ tài xế tối thiểu",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "DR-PRIV-01, FR-SCH-01"
+ },
+ {
+  "key": "F-MST-07",
+  "type": "issue",
+  "epic": "E02",
+  "parent": "E02",
+  "title": "[F-MST-07] Quản lý phiên bản chính sách/quy tắc",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 36,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "BR-TEMP-01, FR-SCH-02, D5"
+ },
+ {
+  "key": "F-MST-07.1",
+  "type": "sub",
+  "epic": "E02",
+  "parent": "F-MST-07",
+  "title": "[F-MST-07.1] Bảng policy_versions (ngưỡng nhiệt, nhịp HACCP, quy tắc giờ lái) có ngày hiệu lực",
+  "owner": "BE2",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 16,
+  "spec": "F-MST-07"
+ },
+ {
+  "key": "F-MST-07.2",
+  "type": "sub",
+  "epic": "E02",
+  "parent": "F-MST-07",
+  "title": "[F-MST-07.2] Màn hình xem/kích hoạt phiên bản chính sách",
+  "owner": "FE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 12,
+  "spec": "F-MST-07"
+ },
+ {
+  "key": "F-MST-07.3",
+  "type": "sub",
+  "epic": "E02",
+  "parent": "F-MST-07",
+  "title": "[F-MST-07.3] Chuyển RULES giờ lái từ hằng số code sang policy_versions",
+  "owner": "BE2",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 8,
+  "spec": "F-MST-07"
+ },
+ {
+  "key": "F-MST-08",
+  "type": "issue",
+  "epic": "E02",
+  "parent": "E02",
+  "title": "[F-MST-08] Luồng phê duyệt thay đổi master",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "S3-01, NFR-SEC-02"
+ },
+ {
+  "key": "F-REC-01",
+  "type": "issue",
+  "epic": "E03",
+  "parent": "E03",
+  "title": "[F-REC-01] Lịch hẹn nhập hàng",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "FR-REC-01"
+ },
+ {
+  "key": "F-REC-02",
+  "type": "issue",
+  "epic": "E03",
+  "parent": "E03",
+  "title": "[F-REC-02] Kiểm hàng nhập từng dòng",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 42,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "FR-REC-02, BR-TEMP-02"
+ },
+ {
+  "key": "F-REC-02.1",
+  "type": "sub",
+  "epic": "E03",
+  "parent": "F-REC-02",
+  "title": "[F-REC-02.1] Rà lại validation và trường theo lane (gạo/bò) theo SCR-REC-02",
+  "owner": "FE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 6,
+  "spec": "F-REC-02"
+ },
+ {
+  "key": "F-REC-02.2",
+  "type": "sub",
+  "epic": "E03",
+  "parent": "F-REC-02",
+  "title": "[F-REC-02.2] Ảnh chứng từ: upload, hash, lưu Supabase Storage private",
+  "owner": "BE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 24,
+  "spec": "F-REC-02"
+ },
+ {
+  "key": "F-REC-02.3",
+  "type": "sub",
+  "epic": "E03",
+  "parent": "F-REC-02",
+  "title": "[F-REC-02.3] Bộ message MSG-REC-*",
+  "owner": "FE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 4,
+  "spec": "F-REC-02"
+ },
+ {
+  "key": "F-REC-02.4",
+  "type": "sub",
+  "epic": "E03",
+  "parent": "F-REC-02",
+  "title": "[F-REC-02.4] Test E2E nhập hàng: tự cách ly, mã bò 9 số, gửi trùng",
+  "owner": "QA1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 8,
+  "spec": "F-REC-02"
+ },
+ {
+  "key": "F-REC-03",
+  "type": "issue",
+  "epic": "E03",
+  "parent": "E03",
+  "title": "[F-REC-03] Nhận/từ chối/giữ & duyệt chênh lệch",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "FR-REC-03"
+ },
+ {
+  "key": "F-REC-04",
+  "type": "issue",
+  "epic": "E03",
+  "parent": "E03",
+  "title": "[F-REC-04] Tạo lô & stock unit bất biến",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "FR-REC-04, DR-LOT-01"
+ },
+ {
+  "key": "F-REC-05",
+  "type": "issue",
+  "epic": "E03",
+  "parent": "E03",
+  "title": "[F-REC-05] Tự động cách ly khi lỗi nhiệt/truy xuất",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "FR-REC-05, FR-INV-05"
+ },
+ {
+  "key": "F-REC-06",
+  "type": "issue",
+  "epic": "E03",
+  "parent": "E03",
+  "title": "[F-REC-06] Yêu cầu dải nhiệt tạm thời",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "FORM-REC-01, D2"
+ },
+ {
+  "key": "F-REC-07",
+  "type": "issue",
+  "epic": "E03",
+  "parent": "E03",
+  "title": "[F-REC-07] Nhập liệu quét mã vạch (GS1-128) dùng chung",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "FR-REC-02, FR-OUT-04"
+ },
+ {
+  "key": "F-INV-01",
+  "type": "issue",
+  "epic": "E04",
+  "parent": "E04",
+  "title": "[F-INV-01] Quản lý sức chứa & trạng thái vị trí",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "FR-INV-01"
+ },
+ {
+  "key": "F-INV-02",
+  "type": "issue",
+  "epic": "E04",
+  "parent": "E04",
+  "title": "[F-INV-02] Gợi ý vị trí put-away",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "FR-INV-02"
+ },
+ {
+  "key": "F-INV-03",
+  "type": "issue",
+  "epic": "E04",
+  "parent": "E04",
+  "title": "[F-INV-03] Ghi nhận di chuyển hàng",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "FR-INV-03, BR-TEMP-02"
+ },
+ {
+  "key": "F-INV-04",
+  "type": "issue",
+  "epic": "E04",
+  "parent": "E04",
+  "title": "[F-INV-04] Kiểm kê mù & duyệt chênh lệch maker-checker",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "FR-INV-04"
+ },
+ {
+  "key": "F-INV-05",
+  "type": "issue",
+  "epic": "E04",
+  "parent": "E04",
+  "title": "[F-INV-05] Máy trạng thái lô: available/quarantine/release/scrap",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 14,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "FR-INV-05"
+ },
+ {
+  "key": "F-INV-05.1",
+  "type": "sub",
+  "epic": "E04",
+  "parent": "F-INV-05",
+  "title": "[F-INV-05.1] Kiểm role cho cách ly/giải phóng/huỷ theo SCR-INV-02",
+  "owner": "BE2",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 4,
+  "spec": "F-INV-05"
+ },
+ {
+  "key": "F-INV-05.2",
+  "type": "sub",
+  "epic": "E04",
+  "parent": "F-INV-05",
+  "title": "[F-INV-05.2] Hiển thị lịch sử sự kiện và lần giao",
+  "owner": "FE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 4,
+  "spec": "F-INV-05"
+ },
+ {
+  "key": "F-INV-05.3",
+  "type": "sub",
+  "epic": "E04",
+  "parent": "F-INV-05",
+  "title": "[F-INV-05.3] Test máy trạng thái lô",
+  "owner": "QA1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 6,
+  "spec": "F-INV-05"
+ },
+ {
+  "key": "F-INV-06",
+  "type": "issue",
+  "epic": "E04",
+  "parent": "E04",
+  "title": "[F-INV-06] Tra cứu tồn kho đa tiêu chí",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P1",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "FR-INV-06"
+ },
+ {
+  "key": "F-INV-07",
+  "type": "issue",
+  "epic": "E04",
+  "parent": "E04",
+  "title": "[F-INV-07] Engine kiểm tra dải nhiệt (SKU × vị trí × thực đo)",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "BR-TEMP-02"
+ },
+ {
+  "key": "F-ALC-01",
+  "type": "issue",
+  "epic": "E05",
+  "parent": "E05",
+  "title": "[F-ALC-01] Logic 2 loại hạn: 賞味期限 vs 消費期限",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "BR-EXP-01, BR-EXP-02"
+ },
+ {
+  "key": "F-ALC-02",
+  "type": "issue",
+  "epic": "E05",
+  "parent": "E05",
+  "title": "[F-ALC-02] Tính cửa sổ giao theo hợp đồng (1/3, 1/2, chỉ nhãn)",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 8,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "BR-DELWIN-01, R-04"
+ },
+ {
+  "key": "F-ALC-02.1",
+  "type": "sub",
+  "epic": "E05",
+  "parent": "F-ALC-02",
+  "title": "[F-ALC-02.1] Lưu bằng chứng tính 1/3–1/2 vào kết quả phân bổ",
+  "owner": "BE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 8,
+  "spec": "F-ALC-02"
+ },
+ {
+  "key": "F-ALC-03",
+  "type": "issue",
+  "epic": "E05",
+  "parent": "E05",
+  "title": "[F-ALC-03] Kho lịch sử giao theo khách-SKU",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "DR-HIST-01"
+ },
+ {
+  "key": "F-ALC-04",
+  "type": "issue",
+  "epic": "E05",
+  "parent": "E05",
+  "title": "[F-ALC-04] Kiểm tra 日付逆転禁止 theo lịch sử từng khách-SKU",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 8,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "BR-DATE-01"
+ },
+ {
+  "key": "F-ALC-04.1",
+  "type": "sub",
+  "epic": "E05",
+  "parent": "F-ALC-04",
+  "title": "[F-ALC-04.1] Test 日付逆転 theo fixture CUS-003/CUS-004, dòng bị từ chối, cùng ngày hạn",
+  "owner": "QA1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 8,
+  "spec": "F-ALC-04"
+ },
+ {
+  "key": "F-ALC-05",
+  "type": "issue",
+  "epic": "E05",
+  "parent": "E05",
+  "title": "[F-ALC-05] Engine phân bổ nguyên tử (atomic allocation)",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 24,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "XL",
+  "lab1h": 176,
+  "proto": false,
+  "spec": "FR-OUT-02, BR-FEFO-01"
+ },
+ {
+  "key": "F-ALC-05.1",
+  "type": "sub",
+  "epic": "E05",
+  "parent": "F-ALC-05",
+  "title": "[F-ALC-05.1] Bộ test fixture R-06 cho thứ tự loại trừ ①〜⑥",
+  "owner": "QA1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 12,
+  "spec": "F-ALC-05"
+ },
+ {
+  "key": "F-ALC-05.2",
+  "type": "sub",
+  "epic": "E05",
+  "parent": "F-ALC-05",
+  "title": "[F-ALC-05.2] Test đồng thời confirm_allocation (không phân bổ vượt)",
+  "owner": "BE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 8,
+  "spec": "F-ALC-05"
+ },
+ {
+  "key": "F-ALC-05.3",
+  "type": "sub",
+  "epic": "E05",
+  "parent": "F-ALC-05",
+  "title": "[F-ALC-05.3] Hiển thị BUSINESS-REVIEW chỉ tính toán, không lưu trạng thái đơn",
+  "owner": "BE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 4,
+  "spec": "F-ALC-05"
+ },
+ {
+  "key": "F-ALC-06",
+  "type": "issue",
+  "epic": "E05",
+  "parent": "E05",
+  "title": "[F-ALC-06] Giải thích kết quả phân bổ / lý do chặn",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 8,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "D1 ghi chú, ACC-DATE-01"
+ },
+ {
+  "key": "F-ALC-06.1",
+  "type": "sub",
+  "epic": "E05",
+  "parent": "F-ALC-06",
+  "title": "[F-ALC-06.1] Bảng ứng viên + chip lý do + cảnh báo 日付逆転 theo SCR-OUT-03",
+  "owner": "FE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 8,
+  "spec": "F-ALC-06"
+ },
+ {
+  "key": "F-OUT-01",
+  "type": "issue",
+  "epic": "E06",
+  "parent": "E06",
+  "title": "[F-OUT-01] Tạo dòng đơn hàng & nhập file đơn",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 38,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": true,
+  "spec": "FR-OUT-01"
+ },
+ {
+  "key": "F-OUT-02",
+  "type": "issue",
+  "epic": "E06",
+  "parent": "E06",
+  "title": "[F-OUT-02] Tạo & gom nhiệm vụ picking",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "FR-OUT-03"
+ },
+ {
+  "key": "F-OUT-03",
+  "type": "issue",
+  "epic": "E06",
+  "parent": "E06",
+  "title": "[F-OUT-03] Xác minh pick/xếp xe bằng quét",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 28,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "FR-OUT-04, BR-TEMP-02"
+ },
+ {
+  "key": "F-OUT-03.1",
+  "type": "sub",
+  "epic": "E06",
+  "parent": "F-OUT-03",
+  "title": "[F-OUT-03.1] Parse mã vạch GS1-128 (lô, hạn) cho ô quét",
+  "owner": "FE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 16,
+  "spec": "F-OUT-03"
+ },
+ {
+  "key": "F-OUT-03.2",
+  "type": "sub",
+  "epic": "E06",
+  "parent": "F-OUT-03",
+  "title": "[F-OUT-03.2] Ánh xạ mã lỗi dispatch_order → MSG-SHP-*",
+  "owner": "BE2",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 4,
+  "spec": "F-OUT-03"
+ },
+ {
+  "key": "F-OUT-03.3",
+  "type": "sub",
+  "epic": "E06",
+  "parent": "F-OUT-03",
+  "title": "[F-OUT-03.3] Test E2E kiểm hàng xuất",
+  "owner": "QA1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 8,
+  "spec": "F-OUT-03"
+ },
+ {
+  "key": "F-OUT-04",
+  "type": "issue",
+  "epic": "E06",
+  "parent": "E06",
+  "title": "[F-OUT-04] Kiểm tra trước xuất phát",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 8,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "FR-OUT-05"
+ },
+ {
+  "key": "F-OUT-04.1",
+  "type": "sub",
+  "epic": "E06",
+  "parent": "F-OUT-04",
+  "title": "[F-OUT-04.1] Nhiệt độ xe ngoài dải → tạo deviation + chặn xuất",
+  "owner": "BE2",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 8,
+  "spec": "F-OUT-04"
+ },
+ {
+  "key": "F-OUT-05",
+  "type": "issue",
+  "epic": "E06",
+  "parent": "E06",
+  "title": "[F-OUT-05] In phiếu xuất (FORM-DSP-01) có cơ sở lịch sử",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 24,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "S",
+  "lab1h": 24,
+  "proto": false,
+  "spec": "R-05, BR-TRACE-01"
+ },
+ {
+  "key": "F-OUT-06",
+  "type": "issue",
+  "epic": "E06",
+  "parent": "E06",
+  "title": "[F-OUT-06] Trả hàng & khiếu nại",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "FR-OUT-07"
+ },
+ {
+  "key": "F-OUT-07",
+  "type": "issue",
+  "epic": "E06",
+  "parent": "E06",
+  "title": "[F-OUT-07] Máy trạng thái đơn hàng",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "D4"
+ },
+ {
+  "key": "F-POD-01",
+  "type": "issue",
+  "epic": "E07",
+  "parent": "E07",
+  "title": "[F-POD-01] Lịch trình tài xế (PWA)",
+  "owner": "FE1",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "FR-SCH-04, D4"
+ },
+ {
+  "key": "F-POD-02",
+  "type": "issue",
+  "epic": "E07",
+  "parent": "E07",
+  "title": "[F-POD-02] Ghi POD theo điều kiện giao",
+  "owner": "FE1",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "FR-OUT-06, BR-POD-01"
+ },
+ {
+  "key": "F-POD-03",
+  "type": "issue",
+  "epic": "E07",
+  "parent": "E07",
+  "title": "[F-POD-03] Hàng đợi offline mã hoá 8 giờ & đồng bộ an toàn",
+  "owner": "FE1",
+  "labels": [],
+  "hours": 176,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "XL",
+  "lab1h": 176,
+  "proto": false,
+  "spec": "NFR-AVL-02, FR-OUT-06, NFR-SEC-03"
+ },
+ {
+  "key": "F-POD-04",
+  "type": "issue",
+  "epic": "E07",
+  "parent": "E07",
+  "title": "[F-POD-04] Hash ảnh, metadata & phiên bản bằng chứng",
+  "owner": "FE1",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "DR-POD-01"
+ },
+ {
+  "key": "F-SCH-01",
+  "type": "issue",
+  "epic": "E08",
+  "parent": "E08",
+  "title": "[F-SCH-01] Tạo tuyến giao hàng",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024"
+  ],
+  "hours": 176,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "XL",
+  "lab1h": 176,
+  "proto": false,
+  "spec": "FR-SCH-01"
+ },
+ {
+  "key": "F-SCH-02",
+  "type": "issue",
+  "epic": "E08",
+  "parent": "E08",
+  "title": "[F-SCH-02] Tích hợp dịch vụ bản đồ (timeout, cache)",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024"
+  ],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "IF-MAP-01"
+ },
+ {
+  "key": "F-SCH-03",
+  "type": "issue",
+  "epic": "E08",
+  "parent": "E08",
+  "title": "[F-SCH-03] Engine kiểm tra tuân thủ giờ lái xe (2024)",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024"
+  ],
+  "hours": 56,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "XL",
+  "lab1h": 176,
+  "proto": false,
+  "spec": "FR-SCH-02, SRC-EXT-03/04"
+ },
+ {
+  "key": "F-SCH-03.1",
+  "type": "sub",
+  "epic": "E08",
+  "parent": "F-SCH-03",
+  "title": "[F-SCH-03.1] Kiểm tra 休息期間 giữa 2 ngày (11h cơ bản, tối thiểu 9h)",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024",
+   "sub-task"
+  ],
+  "hours": 16,
+  "spec": "F-SCH-03"
+ },
+ {
+  "key": "F-SCH-03.2",
+  "type": "sub",
+  "epic": "E08",
+  "parent": "F-SCH-03",
+  "title": "[F-SCH-03.2] Trung bình lái 2 ngày ≤ 9h, 2 tuần ≤ 44h/tuần",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024",
+   "sub-task"
+  ],
+  "hours": 16,
+  "spec": "F-SCH-03"
+ },
+ {
+  "key": "F-SCH-03.3",
+  "type": "sub",
+  "epic": "E08",
+  "parent": "F-SCH-03",
+  "title": "[F-SCH-03.3] 拘束時間 ngày: đếm số lần > 14h/tuần (tối đa 2)",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024",
+   "sub-task"
+  ],
+  "hours": 8,
+  "spec": "F-SCH-03"
+ },
+ {
+  "key": "F-SCH-03.4",
+  "type": "sub",
+  "epic": "E08",
+  "parent": "F-SCH-03",
+  "title": "[F-SCH-03.4] Đối chiếu ngưỡng với nguồn chính thức (OPS-LAW-01)",
+  "owner": "BA",
+  "labels": [
+   "driver-hours-2024",
+   "sub-task"
+  ],
+  "hours": 4,
+  "spec": "F-SCH-03"
+ },
+ {
+  "key": "F-SCH-03.5",
+  "type": "sub",
+  "epic": "E08",
+  "parent": "F-SCH-03",
+  "title": "[F-SCH-03.5] Fixture test tuyến vi phạm / hợp lệ cho từng ngưỡng",
+  "owner": "QA1",
+  "labels": [
+   "driver-hours-2024",
+   "sub-task"
+  ],
+  "hours": 12,
+  "spec": "F-SCH-03"
+ },
+ {
+  "key": "F-SCH-04",
+  "type": "issue",
+  "epic": "E08",
+  "parent": "E08",
+  "title": "[F-SCH-04] Tự chèn điểm nghỉ trước 4h lái liên tục",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024"
+  ],
+  "hours": 6,
+  "rule": "tổng sub-issue",
+  "prio": "P1",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "FR-SCH-03"
+ },
+ {
+  "key": "F-SCH-04.1",
+  "type": "sub",
+  "epic": "E08",
+  "parent": "F-SCH-04",
+  "title": "[F-SCH-04.1] Tự chèn nghỉ: tôn trọng mảnh ≥ 10 phút, không coi bốc dỡ/chờ là nghỉ",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024",
+   "sub-task"
+  ],
+  "hours": 6,
+  "spec": "F-SCH-04"
+ },
+ {
+  "key": "F-SCH-05",
+  "type": "issue",
+  "epic": "E08",
+  "parent": "E08",
+  "title": "[F-SCH-05] Phiên bản & publish tuyến",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024"
+  ],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "FR-SCH-04, DR-ROUTE-01"
+ },
+ {
+  "key": "F-SCH-06",
+  "type": "issue",
+  "epic": "E08",
+  "parent": "E08",
+  "title": "[F-SCH-06] Ghi sự kiện bất khả kháng tách khỏi lịch thường",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024"
+  ],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "FR-SCH-05"
+ },
+ {
+  "key": "F-SCH-07",
+  "type": "issue",
+  "epic": "E08",
+  "parent": "E08",
+  "title": "[F-SCH-07] Timeline tuyến & hiển thị vi phạm",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024"
+  ],
+  "hours": 38,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": true,
+  "spec": "FR-SCH-02, D5"
+ },
+ {
+  "key": "F-SCH-08",
+  "type": "issue",
+  "epic": "E08",
+  "parent": "E08",
+  "title": "[F-SCH-08] Luỹ kế giờ thực tế của tài xế",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024"
+  ],
+  "hours": 56,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "FR-SCH-02, R-06"
+ },
+ {
+  "key": "F-SCH-08.1",
+  "type": "sub",
+  "epic": "E08",
+  "parent": "F-SCH-08",
+  "title": "[F-SCH-08.1] Bảng driver_duty_actuals (kế hoạch / thực tế / sự kiện có bằng chứng)",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024",
+   "sub-task"
+  ],
+  "hours": 12,
+  "spec": "F-SCH-08"
+ },
+ {
+  "key": "F-SCH-08.2",
+  "type": "sub",
+  "epic": "E08",
+  "parent": "F-SCH-08",
+  "title": "[F-SCH-08.2] Luỹ kế 284h/tháng, 3.300h/năm, tăng ca 960h/năm + cảnh báo sớm",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024",
+   "sub-task"
+  ],
+  "hours": 24,
+  "spec": "F-SCH-08"
+ },
+ {
+  "key": "F-SCH-08.3",
+  "type": "sub",
+  "epic": "E08",
+  "parent": "F-SCH-08",
+  "title": "[F-SCH-08.3] Nhập số dư đầu kỳ bằng CSV có phê duyệt (chờ Q18)",
+  "owner": "BE2",
+  "labels": [
+   "driver-hours-2024",
+   "sub-task"
+  ],
+  "hours": 8,
+  "spec": "F-SCH-08"
+ },
+ {
+  "key": "F-SCH-08.4",
+  "type": "sub",
+  "epic": "E08",
+  "parent": "F-SCH-08",
+  "title": "[F-SCH-08.4] Màn hình tổng hợp giờ tài xế SCR-SCH-05",
+  "owner": "FE1",
+  "labels": [
+   "driver-hours-2024",
+   "sub-task"
+  ],
+  "hours": 12,
+  "spec": "F-SCH-08"
+ },
+ {
+  "key": "F-TMP-01",
+  "type": "issue",
+  "epic": "E09",
+  "parent": "E09",
+  "title": "[F-TMP-01] Nhập CSV datalogger có hash",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "FR-TEMP-01, IF-LOG-01"
+ },
+ {
+  "key": "F-TMP-02",
+  "type": "issue",
+  "epic": "E09",
+  "parent": "E09",
+  "title": "[F-TMP-02] Đánh giá số đo & tạo sự kiện lệch nhiệt",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 38,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": true,
+  "spec": "FR-TEMP-02"
+ },
+ {
+  "key": "F-TMP-03",
+  "type": "issue",
+  "epic": "E09",
+  "parent": "E09",
+  "title": "[F-TMP-03] Hàng đợi alarm & SLA 15 phút",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 20,
+  "rule": "tổng sub-issue",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "FR-TEMP-03"
+ },
+ {
+  "key": "F-TMP-03.1",
+  "type": "sub",
+  "epic": "E09",
+  "parent": "F-TMP-03",
+  "title": "[F-TMP-03.1] Báo cáo KPI alarm review trễ (> 15 phút)",
+  "owner": "BE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 8,
+  "spec": "F-TMP-03"
+ },
+ {
+  "key": "F-TMP-03.2",
+  "type": "sub",
+  "epic": "E09",
+  "parent": "F-TMP-03",
+  "title": "[F-TMP-03.2] Alarm → khoá phân bổ lô liên quan (chờ Q23)",
+  "owner": "BE1",
+  "labels": [
+   "sub-task"
+  ],
+  "hours": 12,
+  "spec": "F-TMP-03"
+ },
+ {
+  "key": "F-TMP-04",
+  "type": "issue",
+  "epic": "E09",
+  "parent": "E09",
+  "title": "[F-TMP-04] Quản lý deviation case",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "FR-TEMP-04"
+ },
+ {
+  "key": "F-TMP-05",
+  "type": "issue",
+  "epic": "E09",
+  "parent": "E09",
+  "title": "[F-TMP-05] Kiểm tra đầy đủ hồ sơ HACCP theo nhịp",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "BR-HACCP-01"
+ },
+ {
+  "key": "F-TMP-06",
+  "type": "issue",
+  "epic": "E09",
+  "parent": "E09",
+  "title": "[F-TMP-06] Sổ HACCP hằng ngày & review",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "BR-HACCP-01, R-05"
+ },
+ {
+  "key": "F-TMP-07",
+  "type": "issue",
+  "epic": "E09",
+  "parent": "E09",
+  "title": "[F-TMP-07] Đóng gói hồ sơ HACCP tháng",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "S1-03 KPI, FR-RPT-02"
+ },
+ {
+  "key": "F-TRC-01",
+  "type": "issue",
+  "epic": "E10",
+  "parent": "E10",
+  "title": "[F-TRC-01] Lane gạo: transaction ID, SL, ngày, đối tác, nơi sản xuất",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "BR-TRACE-01"
+ },
+ {
+  "key": "F-TRC-02",
+  "type": "issue",
+  "epic": "E10",
+  "parent": "E10",
+  "title": "[F-TRC-02] Lane bò: mã cá thể 10 số xuyên suốt",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 19,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": true,
+  "spec": "BR-TRACE-02, R-06"
+ },
+ {
+  "key": "F-TRC-03",
+  "type": "issue",
+  "epic": "E10",
+  "parent": "E10",
+  "title": "[F-TRC-03] Lane nội bộ: lô nội bộ & liên kết đối tác có cấu trúc",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "BR-TRACE-03"
+ },
+ {
+  "key": "F-TRC-04",
+  "type": "issue",
+  "epic": "E10",
+  "parent": "E10",
+  "title": "[F-TRC-04] Tra cứu truy xuất xuôi/ngược",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 38,
+  "rule": "LAB-1 × 0,4 (đã có trong prototype)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": true,
+  "spec": "FR-TRC-01, NFR-PERF-02"
+ },
+ {
+  "key": "F-TRC-05",
+  "type": "issue",
+  "epic": "E10",
+  "parent": "E10",
+  "title": "[F-TRC-05] Recall case & đối soát số lượng",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "FR-TRC-02"
+ },
+ {
+  "key": "F-TRC-06",
+  "type": "issue",
+  "epic": "E10",
+  "parent": "E10",
+  "title": "[F-TRC-06] Tạo thông báo thu hồi có phiên bản & duyệt",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "FR-TRC-03"
+ },
+ {
+  "key": "F-RPT-01",
+  "type": "issue",
+  "epic": "E11",
+  "parent": "E11",
+  "title": "[F-RPT-01] 12 báo cáo vận hành",
+  "owner": "FE1",
+  "labels": [],
+  "hours": 176,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "XL",
+  "lab1h": 176,
+  "proto": false,
+  "spec": "FR-RPT-01"
+ },
+ {
+  "key": "F-RPT-02",
+  "type": "issue",
+  "epic": "E11",
+  "parent": "E11",
+  "title": "[F-RPT-02] Đo lường KPI baseline",
+  "owner": "FE1",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "S1-03"
+ },
+ {
+  "key": "F-RPT-03",
+  "type": "issue",
+  "epic": "E11",
+  "parent": "E11",
+  "title": "[F-RPT-03] Xuất bằng chứng kiểm toán có manifest checksum",
+  "owner": "FE1",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "FR-RPT-02, IF-ARCH-01"
+ },
+ {
+  "key": "F-RPT-04",
+  "type": "issue",
+  "epic": "E11",
+  "parent": "E11",
+  "title": "[F-RPT-04] Báo cáo đối soát cuối ngày",
+  "owner": "FE1",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P1",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "S1-01"
+ },
+ {
+  "key": "F-INT-01",
+  "type": "issue",
+  "epic": "E12",
+  "parent": "E12",
+  "title": "[F-INT-01] Tích hợp ERP qua SFTP (CSV UTF-8)",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "IF-ERP-01"
+ },
+ {
+  "key": "F-INT-02",
+  "type": "issue",
+  "epic": "E12",
+  "parent": "E12",
+  "title": "[F-INT-02] Giám sát job tích hợp",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "IF-*, NFR-OPS-01"
+ },
+ {
+  "key": "F-INT-03",
+  "type": "issue",
+  "epic": "E12",
+  "parent": "E12",
+  "title": "[F-INT-03] Lưu trữ, retention & legal hold",
+  "owner": "BE1",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "DR-RET-01, IF-ARCH-01"
+ },
+ {
+  "key": "F-MIG-01",
+  "type": "issue",
+  "epic": "E13",
+  "parent": "E13",
+  "title": "[F-MIG-01] Profiling & mapping dữ liệu nguồn",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "S4-01, DR-MIG-01"
+ },
+ {
+  "key": "F-MIG-02",
+  "type": "issue",
+  "epic": "E13",
+  "parent": "E13",
+  "title": "[F-MIG-02] Load & đối soát có lineage",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 96,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "L",
+  "lab1h": 96,
+  "proto": false,
+  "spec": "DR-MIG-01, ACC-MIG-01"
+ },
+ {
+  "key": "F-MIG-03",
+  "type": "issue",
+  "epic": "E13",
+  "parent": "E13",
+  "title": "[F-MIG-03] Di chuyển ảnh POD cũ theo hash",
+  "owner": "BE2",
+  "labels": [],
+  "hours": 48,
+  "rule": "LAB-1 (MD × 8)",
+  "prio": "P0",
+  "cx": "M",
+  "lab1h": 48,
+  "proto": false,
+  "spec": "S4-01"
+ },
+ {
+  "key": "Q-01",
+  "type": "issue",
+  "epic": "E08",
+  "parent": "E08",
+  "title": "[Q-01] Làm rõ: có áp dụng ngoại lệ giờ lái (đường dài, nghỉ chia, 2 tài xế, phà)? (Q15)",
+  "owner": "PL",
+  "labels": [
+   "clarify",
+   "driver-hours-2024"
+  ],
+  "hours": 2,
+  "rule": "cố định 2h (PL/BA)",
+  "spec": "business-rules.md §6",
+  "prio": "P0",
+  "cx": "—",
+  "lab1h": 0,
+  "proto": false
+ },
+ {
+  "key": "Q-02",
+  "type": "issue",
+  "epic": "E08",
+  "parent": "E08",
+  "title": "[Q-02] Làm rõ: nguồn số dư giờ tháng/năm của tài xế tại go-live (Q18)",
+  "owner": "PL",
+  "labels": [
+   "clarify",
+   "driver-hours-2024"
+  ],
+  "hours": 2,
+  "rule": "cố định 2h (PL/BA)",
+  "spec": "business-rules.md §6, SCR-SCH-02",
+  "prio": "P0",
+  "cx": "—",
+  "lab1h": 0,
+  "proto": false
+ },
+ {
+  "key": "Q-03",
+  "type": "issue",
+  "epic": "E05",
+  "parent": "E05",
+  "title": "[Q-03] Làm rõ: vi phạm cửa sổ giao có cho override có phê duyệt không? (Q10)",
+  "owner": "PL",
+  "labels": [
+   "clarify"
+  ],
+  "hours": 2,
+  "rule": "cố định 2h (PL/BA)",
+  "spec": "SCR-OUT-03, PREMISE LAB-4 §5",
+  "prio": "P0",
+  "cx": "—",
+  "lab1h": 0,
+  "proto": false
+ },
+ {
+  "key": "Q-04",
+  "type": "issue",
+  "epic": "E09",
+  "parent": "E09",
+  "title": "[Q-04] Làm rõ: thời điểm cách ly lô khi có alarm (Q23)",
+  "owner": "PL",
+  "labels": [
+   "clarify"
+  ],
+  "hours": 2,
+  "rule": "cố định 2h (PL/BA)",
+  "spec": "SCR-TMP-03",
+  "prio": "P0",
+  "cx": "—",
+  "lab1h": 0,
+  "proto": false
+ },
+ {
+  "key": "Q-05",
+  "type": "issue",
+  "epic": "E07",
+  "parent": "E07",
+  "title": "[Q-05] Làm rõ: ma trận bằng chứng POD theo từng khách (Q14)",
+  "owner": "PL",
+  "labels": [
+   "clarify"
+  ],
+  "hours": 2,
+  "rule": "cố định 2h (PL/BA)",
+  "spec": "SCR-MST-02 item 4",
+  "prio": "P0",
+  "cx": "—",
+  "lab1h": 0,
+  "proto": false
+ },
+ {
+  "key": "N-01",
+  "type": "issue",
+  "epic": "E14",
+  "parent": "E14",
+  "title": "[N-01] Môi trường dev/test/UAT/prod + CI/CD + chạy test domain lib",
+  "owner": "QA1",
+  "labels": [
+   "nfr"
+  ],
+  "hours": 120,
+  "rule": "WBS LAB-1 (MD × 8)",
+  "spec": "NFR-*",
+  "prio": "P0",
+  "cx": "—",
+  "lab1h": 280,
+  "proto": false
+ },
+ {
+  "key": "N-02",
+  "type": "issue",
+  "epic": "E14",
+  "parent": "E14",
+  "title": "[N-02] Load test 80 CCU và truy xuất 3 năm",
+  "owner": "QA1",
+  "labels": [
+   "nfr"
+  ],
+  "hours": 120,
+  "rule": "WBS LAB-1 (MD × 8)",
+  "spec": "NFR-*",
+  "prio": "P0",
+  "cx": "—",
+  "lab1h": 120,
+  "proto": false
+ },
+ {
+  "key": "N-03",
+  "type": "issue",
+  "epic": "E14",
+  "parent": "E14",
+  "title": "[N-03] Bảo mật: threat model, SBOM, scan",
+  "owner": "QA1",
+  "labels": [
+   "nfr"
+  ],
+  "hours": 80,
+  "rule": "WBS LAB-1 (MD × 8)",
+  "spec": "NFR-*",
+  "prio": "P0",
+  "cx": "—",
+  "lab1h": 80,
+  "proto": false
+ },
+ {
+  "key": "N-04",
+  "type": "issue",
+  "epic": "E14",
+  "parent": "E14",
+  "title": "[N-04] Accessibility WCAG 2.2 AA",
+  "owner": "QA1",
+  "labels": [
+   "nfr"
+  ],
+  "hours": 64,
+  "rule": "WBS LAB-1 (MD × 8)",
+  "spec": "NFR-*",
+  "prio": "P0",
+  "cx": "—",
+  "lab1h": 64,
+  "proto": false
+ },
+ {
+  "key": "N-05",
+  "type": "issue",
+  "epic": "E14",
+  "parent": "E14",
+  "title": "[N-05] Restore drill RTO 4h / RPO 15 phút",
+  "owner": "QA1",
+  "labels": [
+   "nfr"
+  ],
+  "hours": 40,
+  "rule": "WBS LAB-1 (MD × 8)",
+  "spec": "NFR-*",
+  "prio": "P0",
+  "cx": "—",
+  "lab1h": 40,
+  "proto": false
+ },
+ {
+  "key": "N-06",
+  "type": "issue",
+  "epic": "E14",
+  "parent": "E14",
+  "title": "[N-06] Observability: alert, runbook, correlation ID",
+  "owner": "QA1",
+  "labels": [
+   "nfr"
+  ],
+  "hours": 40,
+  "rule": "WBS LAB-1 (MD × 8)",
+  "spec": "NFR-*",
+  "prio": "P0",
+  "cx": "—",
+  "lab1h": 40,
+  "proto": false
+ },
+ {
+  "key": "N-07",
+  "type": "issue",
+  "epic": "E14",
+  "parent": "E14",
+  "title": "[N-07] Dời DB sang Tokyo + đặt function region gần DB",
+  "owner": "BE1",
+  "labels": [
+   "nfr"
+  ],
+  "hours": 16,
+  "rule": "WBS LAB-1 (MD × 8)",
+  "spec": "NFR-*",
+  "prio": "P0",
+  "cx": "—",
+  "lab1h": 0,
+  "proto": false
+ }
+]

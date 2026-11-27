@@ -1,0 +1,147 @@
+key,type,epic,parent,title,hours,owner,labels,iteration,status
+E01,epic,E01,,"[E01] Nền tảng, xác thực & phân quyền",0,BE1,epic,,Todo
+E02,epic,E02,,[E02] Master & phiên bản chính sách,0,BE2,epic,,Todo
+E03,epic,E03,,[E03] Nhập hàng (kiểm hàng nhập),0,BE1,epic,,Todo
+E04,epic,E04,,[E04] Tồn kho & 3 dải nhiệt,0,BE2,epic,,Todo
+E05,epic,E05,,[E05] Hạn dùng & phân bổ (日付逆転),0,BE1,epic,,Todo
+E06,epic,E06,,[E06] Xuất hàng (kiểm hàng xuất),0,BE2,epic,,Todo
+E07,epic,E07,,[E07] Giao hàng & POD (app tài xế),0,FE1,epic,,Todo
+E08,epic,E08,,[E08] Lập tuyến & giới hạn giờ lái xe tải 2024,0,BE2,epic;driver-hours-2024,,Todo
+E09,epic,E09,,[E09] Nhiệt độ & HACCP,0,BE1,epic,,Todo
+E10,epic,E10,,[E10] Truy xuất & thu hồi,0,BE2,epic,,Todo
+E11,epic,E11,,[E11] Báo cáo & kiểm toán,0,FE1,epic,,Todo
+E12,epic,E12,,[E12] Tích hợp & lưu trữ,0,BE1,epic,,Todo
+E13,epic,E13,,[E13] Di chuyển dữ liệu,0,BE2,epic,,Todo
+E14,epic,E14,,"[E14] NFR, kiểm thử & vận hành",0,QA1,epic,,Todo
+F-COM-01,issue,E01,E01,"[F-COM-01] Đăng nhập SSO, MFA, xác thực thiết bị tài xế",42,BE1,,,Todo
+F-COM-01.1,sub,E01,F-COM-01,[F-COM-01.1] Tách thông báo lỗi đăng nhập MSG-AUTH-001/002/003,4,FE1,sub-task,Sprint 1,Done
+F-COM-01.2,sub,E01,F-COM-01,[F-COM-01.2] Đăng nhập SSO OIDC + ánh xạ nhóm IdP → role,24,BE1,sub-task,,Todo
+F-COM-01.3,sub,E01,F-COM-01,[F-COM-01.3] MFA cho admin/qa,8,BE1,sub-task,,Todo
+F-COM-01.4,sub,E01,F-COM-01,[F-COM-01.4] Test E2E middleware chặn trang và API (401),6,QA1,sub-task,,Todo
+F-COM-02,issue,E01,E01,[F-COM-02] Phân quyền RBAC & tách người lập/người duyệt,56,BE1,,,Todo
+F-COM-02.1,sub,E01,F-COM-02,[F-COM-02.1] Ma trận quyền 7 role ở tầng API,16,BE1,sub-task,Sprint 1,Done
+F-COM-02.2,sub,E01,F-COM-02,[F-COM-02.2] RLS theo role (thay policy authenticated-all),16,BE1,sub-task,,Todo
+F-COM-02.3,sub,E01,F-COM-02,[F-COM-02.3] Màn hình quản trị người dùng và role (SCR-ADM-01),16,FE1,sub-task,Sprint 1,Done
+F-COM-02.4,sub,E01,F-COM-02,[F-COM-02.4] Test phân quyền theo bảng mục 6 của 8 screen spec,8,QA1,sub-task,,Todo
+F-COM-03,issue,E01,E01,[F-COM-03] Phiên ngắn & tự khoá cho thiết bị dùng chung ở cửa kho,48,BE1,,,Todo
+F-COM-04,issue,E01,E01,[F-COM-04] Nhật ký sự kiện chỉ-ghi-thêm (append-only) & correlation ID,38,BE1,,,Todo
+F-COM-05,issue,E01,E01,[F-COM-05] Thông báo qua mail relay có hàng đợi retry,48,BE1,,,Todo
+F-COM-06,issue,E01,E01,"[F-COM-06] Khung UI tiếng Nhật, JST, WCAG 2.2 AA",19,BE1,,,Todo
+F-COM-07,issue,E01,E01,[F-COM-07] Khung idempotency cho thao tác retry,19,BE1,,,Todo
+F-MST-01,issue,E02,E02,[F-MST-01] Quản lý SKU master,19,BE2,,,Todo
+F-MST-02,issue,E02,E02,[F-MST-02] Quản lý khách hàng & hợp đồng khách-SKU,36,BE2,,,Todo
+F-MST-02.1,sub,E02,F-MST-02,[F-MST-02.1] Quy tắc cửa sổ giao có ngày hiệu lực,16,BE2,sub-task,,Todo
+F-MST-02.2,sub,E02,F-MST-02,[F-MST-02.2] Ma trận bằng chứng POD theo hợp đồng (chờ Q14),16,BE2,sub-task,,Todo
+F-MST-02.3,sub,E02,F-MST-02,[F-MST-02.3] Khoá dropdown theo role trên SCR-MST-02,4,FE1,sub-task,,Todo
+F-MST-03,issue,E02,E02,[F-MST-03] Quản lý nhà cung cấp,24,BE2,,,Todo
+F-MST-04,issue,E02,E02,[F-MST-04] Quản lý vị trí kho (zone/vị trí/-Q),19,BE2,,,Todo
+F-MST-05,issue,E02,E02,"[F-MST-05] Quản lý thiết bị (logger, thiết bị kho)",24,BE2,,,Todo
+F-MST-06,issue,E02,E02,[F-MST-06] Quản lý xe & hồ sơ tài xế tối thiểu,48,BE2,,,Todo
+F-MST-07,issue,E02,E02,[F-MST-07] Quản lý phiên bản chính sách/quy tắc,36,BE2,,,Todo
+F-MST-07.1,sub,E02,F-MST-07,"[F-MST-07.1] Bảng policy_versions (ngưỡng nhiệt, nhịp HACCP, quy tắc giờ lái) có ngày hiệu lực",16,BE2,sub-task,Sprint 1,Done
+F-MST-07.2,sub,E02,F-MST-07,[F-MST-07.2] Màn hình xem/kích hoạt phiên bản chính sách,12,FE1,sub-task,,Todo
+F-MST-07.3,sub,E02,F-MST-07,[F-MST-07.3] Chuyển RULES giờ lái từ hằng số code sang policy_versions,8,BE2,sub-task,,Todo
+F-MST-08,issue,E02,E02,[F-MST-08] Luồng phê duyệt thay đổi master,48,BE2,,,Todo
+F-REC-01,issue,E03,E03,[F-REC-01] Lịch hẹn nhập hàng,48,BE1,,,Todo
+F-REC-02,issue,E03,E03,[F-REC-02] Kiểm hàng nhập từng dòng,42,BE1,,,Todo
+F-REC-02.1,sub,E03,F-REC-02,[F-REC-02.1] Rà lại validation và trường theo lane (gạo/bò) theo SCR-REC-02,6,FE1,sub-task,,Todo
+F-REC-02.2,sub,E03,F-REC-02,"[F-REC-02.2] Ảnh chứng từ: upload, hash, lưu Supabase Storage private",24,BE1,sub-task,Sprint 1,In Progress
+F-REC-02.3,sub,E03,F-REC-02,[F-REC-02.3] Bộ message MSG-REC-*,4,FE1,sub-task,,Todo
+F-REC-02.4,sub,E03,F-REC-02,"[F-REC-02.4] Test E2E nhập hàng: tự cách ly, mã bò 9 số, gửi trùng",8,QA1,sub-task,Sprint 1,Done
+F-REC-03,issue,E03,E03,[F-REC-03] Nhận/từ chối/giữ & duyệt chênh lệch,48,BE1,,,Todo
+F-REC-04,issue,E03,E03,[F-REC-04] Tạo lô & stock unit bất biến,19,BE1,,,Todo
+F-REC-05,issue,E03,E03,[F-REC-05] Tự động cách ly khi lỗi nhiệt/truy xuất,19,BE1,,,Todo
+F-REC-06,issue,E03,E03,[F-REC-06] Yêu cầu dải nhiệt tạm thời,48,BE1,,,Todo
+F-REC-07,issue,E03,E03,[F-REC-07] Nhập liệu quét mã vạch (GS1-128) dùng chung,19,BE1,,,Todo
+F-INV-01,issue,E04,E04,[F-INV-01] Quản lý sức chứa & trạng thái vị trí,48,BE2,,,Todo
+F-INV-02,issue,E04,E04,[F-INV-02] Gợi ý vị trí put-away,96,BE2,,,Todo
+F-INV-03,issue,E04,E04,[F-INV-03] Ghi nhận di chuyển hàng,19,BE2,,,Todo
+F-INV-04,issue,E04,E04,[F-INV-04] Kiểm kê mù & duyệt chênh lệch maker-checker,96,BE2,,,Todo
+F-INV-05,issue,E04,E04,[F-INV-05] Máy trạng thái lô: available/quarantine/release/scrap,14,BE2,,,Todo
+F-INV-05.1,sub,E04,F-INV-05,[F-INV-05.1] Kiểm role cho cách ly/giải phóng/huỷ theo SCR-INV-02,4,BE2,sub-task,,Todo
+F-INV-05.2,sub,E04,F-INV-05,[F-INV-05.2] Hiển thị lịch sử sự kiện và lần giao,4,FE1,sub-task,,Todo
+F-INV-05.3,sub,E04,F-INV-05,[F-INV-05.3] Test máy trạng thái lô,6,QA1,sub-task,,Todo
+F-INV-06,issue,E04,E04,[F-INV-06] Tra cứu tồn kho đa tiêu chí,19,BE2,,,Todo
+F-INV-07,issue,E04,E04,[F-INV-07] Engine kiểm tra dải nhiệt (SKU × vị trí × thực đo),19,BE2,,,Todo
+F-ALC-01,issue,E05,E05,[F-ALC-01] Logic 2 loại hạn: 賞味期限 vs 消費期限,19,BE1,,,Todo
+F-ALC-02,issue,E05,E05,"[F-ALC-02] Tính cửa sổ giao theo hợp đồng (1/3, 1/2, chỉ nhãn)",8,BE1,,,Todo
+F-ALC-02.1,sub,E05,F-ALC-02,[F-ALC-02.1] Lưu bằng chứng tính 1/3–1/2 vào kết quả phân bổ,8,BE1,sub-task,,Todo
+F-ALC-03,issue,E05,E05,[F-ALC-03] Kho lịch sử giao theo khách-SKU,19,BE1,,,Todo
+F-ALC-04,issue,E05,E05,[F-ALC-04] Kiểm tra 日付逆転禁止 theo lịch sử từng khách-SKU,8,BE1,,,Todo
+F-ALC-04.1,sub,E05,F-ALC-04,"[F-ALC-04.1] Test 日付逆転 theo fixture CUS-003/CUS-004, dòng bị từ chối, cùng ngày hạn",8,QA1,sub-task,,Todo
+F-ALC-05,issue,E05,E05,[F-ALC-05] Engine phân bổ nguyên tử (atomic allocation),24,BE1,,,Todo
+F-ALC-05.1,sub,E05,F-ALC-05,[F-ALC-05.1] Bộ test fixture R-06 cho thứ tự loại trừ ①〜⑥,12,QA1,sub-task,Sprint 1,Done
+F-ALC-05.2,sub,E05,F-ALC-05,[F-ALC-05.2] Test đồng thời confirm_allocation (không phân bổ vượt),8,BE1,sub-task,Sprint 1,Done
+F-ALC-05.3,sub,E05,F-ALC-05,"[F-ALC-05.3] Hiển thị BUSINESS-REVIEW chỉ tính toán, không lưu trạng thái đơn",4,BE1,sub-task,,Todo
+F-ALC-06,issue,E05,E05,[F-ALC-06] Giải thích kết quả phân bổ / lý do chặn,8,BE1,,,Todo
+F-ALC-06.1,sub,E05,F-ALC-06,[F-ALC-06.1] Bảng ứng viên + chip lý do + cảnh báo 日付逆転 theo SCR-OUT-03,8,FE1,sub-task,,Todo
+F-OUT-01,issue,E06,E06,[F-OUT-01] Tạo dòng đơn hàng & nhập file đơn,38,BE2,,,Todo
+F-OUT-02,issue,E06,E06,[F-OUT-02] Tạo & gom nhiệm vụ picking,96,BE2,,,Todo
+F-OUT-03,issue,E06,E06,[F-OUT-03] Xác minh pick/xếp xe bằng quét,28,BE2,,,Todo
+F-OUT-03.1,sub,E06,F-OUT-03,"[F-OUT-03.1] Parse mã vạch GS1-128 (lô, hạn) cho ô quét",16,FE1,sub-task,Sprint 1,In Progress
+F-OUT-03.2,sub,E06,F-OUT-03,[F-OUT-03.2] Ánh xạ mã lỗi dispatch_order → MSG-SHP-*,4,BE2,sub-task,,Todo
+F-OUT-03.3,sub,E06,F-OUT-03,[F-OUT-03.3] Test E2E kiểm hàng xuất,8,QA1,sub-task,Sprint 1,Todo
+F-OUT-04,issue,E06,E06,[F-OUT-04] Kiểm tra trước xuất phát,8,BE2,,,Todo
+F-OUT-04.1,sub,E06,F-OUT-04,[F-OUT-04.1] Nhiệt độ xe ngoài dải → tạo deviation + chặn xuất,8,BE2,sub-task,Sprint 1,Done
+F-OUT-05,issue,E06,E06,[F-OUT-05] In phiếu xuất (FORM-DSP-01) có cơ sở lịch sử,24,BE2,,,Todo
+F-OUT-06,issue,E06,E06,[F-OUT-06] Trả hàng & khiếu nại,96,BE2,,,Todo
+F-OUT-07,issue,E06,E06,[F-OUT-07] Máy trạng thái đơn hàng,19,BE2,,,Todo
+F-POD-01,issue,E07,E07,[F-POD-01] Lịch trình tài xế (PWA),48,FE1,,,Todo
+F-POD-02,issue,E07,E07,[F-POD-02] Ghi POD theo điều kiện giao,96,FE1,,,Todo
+F-POD-03,issue,E07,E07,[F-POD-03] Hàng đợi offline mã hoá 8 giờ & đồng bộ an toàn,176,FE1,,,Todo
+F-POD-04,issue,E07,E07,"[F-POD-04] Hash ảnh, metadata & phiên bản bằng chứng",48,FE1,,,Todo
+F-SCH-01,issue,E08,E08,[F-SCH-01] Tạo tuyến giao hàng,176,BE2,driver-hours-2024,,Todo
+F-SCH-02,issue,E08,E08,"[F-SCH-02] Tích hợp dịch vụ bản đồ (timeout, cache)",96,BE2,driver-hours-2024,,Todo
+F-SCH-03,issue,E08,E08,[F-SCH-03] Engine kiểm tra tuân thủ giờ lái xe (2024),56,BE2,driver-hours-2024,,Todo
+F-SCH-03.1,sub,E08,F-SCH-03,"[F-SCH-03.1] Kiểm tra 休息期間 giữa 2 ngày (11h cơ bản, tối thiểu 9h)",16,BE2,driver-hours-2024;sub-task,Sprint 1,Done
+F-SCH-03.2,sub,E08,F-SCH-03,"[F-SCH-03.2] Trung bình lái 2 ngày ≤ 9h, 2 tuần ≤ 44h/tuần",16,BE2,driver-hours-2024;sub-task,Sprint 1,Done
+F-SCH-03.3,sub,E08,F-SCH-03,[F-SCH-03.3] 拘束時間 ngày: đếm số lần > 14h/tuần (tối đa 2),8,BE2,driver-hours-2024;sub-task,,Todo
+F-SCH-03.4,sub,E08,F-SCH-03,[F-SCH-03.4] Đối chiếu ngưỡng với nguồn chính thức (OPS-LAW-01),4,BA,driver-hours-2024;sub-task,Sprint 1,Done
+F-SCH-03.5,sub,E08,F-SCH-03,[F-SCH-03.5] Fixture test tuyến vi phạm / hợp lệ cho từng ngưỡng,12,QA1,driver-hours-2024;sub-task,,Todo
+F-SCH-04,issue,E08,E08,[F-SCH-04] Tự chèn điểm nghỉ trước 4h lái liên tục,6,BE2,driver-hours-2024,,Todo
+F-SCH-04.1,sub,E08,F-SCH-04,"[F-SCH-04.1] Tự chèn nghỉ: tôn trọng mảnh ≥ 10 phút, không coi bốc dỡ/chờ là nghỉ",6,BE2,driver-hours-2024;sub-task,,Todo
+F-SCH-05,issue,E08,E08,[F-SCH-05] Phiên bản & publish tuyến,19,BE2,driver-hours-2024,,Todo
+F-SCH-06,issue,E08,E08,[F-SCH-06] Ghi sự kiện bất khả kháng tách khỏi lịch thường,48,BE2,driver-hours-2024,,Todo
+F-SCH-07,issue,E08,E08,[F-SCH-07] Timeline tuyến & hiển thị vi phạm,38,BE2,driver-hours-2024,,Todo
+F-SCH-08,issue,E08,E08,[F-SCH-08] Luỹ kế giờ thực tế của tài xế,56,BE2,driver-hours-2024,,Todo
+F-SCH-08.1,sub,E08,F-SCH-08,[F-SCH-08.1] Bảng driver_duty_actuals (kế hoạch / thực tế / sự kiện có bằng chứng),12,BE2,driver-hours-2024;sub-task,,Todo
+F-SCH-08.2,sub,E08,F-SCH-08,"[F-SCH-08.2] Luỹ kế 284h/tháng, 3.300h/năm, tăng ca 960h/năm + cảnh báo sớm",24,BE2,driver-hours-2024;sub-task,Sprint 1,In Progress
+F-SCH-08.3,sub,E08,F-SCH-08,[F-SCH-08.3] Nhập số dư đầu kỳ bằng CSV có phê duyệt (chờ Q18),8,BE2,driver-hours-2024;sub-task,Sprint 1,Todo
+F-SCH-08.4,sub,E08,F-SCH-08,[F-SCH-08.4] Màn hình tổng hợp giờ tài xế SCR-SCH-05,12,FE1,driver-hours-2024;sub-task,,Todo
+F-TMP-01,issue,E09,E09,[F-TMP-01] Nhập CSV datalogger có hash,96,BE1,,,Todo
+F-TMP-02,issue,E09,E09,[F-TMP-02] Đánh giá số đo & tạo sự kiện lệch nhiệt,38,BE1,,,Todo
+F-TMP-03,issue,E09,E09,[F-TMP-03] Hàng đợi alarm & SLA 15 phút,20,BE1,,,Todo
+F-TMP-03.1,sub,E09,F-TMP-03,[F-TMP-03.1] Báo cáo KPI alarm review trễ (> 15 phút),8,BE1,sub-task,Sprint 1,Done
+F-TMP-03.2,sub,E09,F-TMP-03,[F-TMP-03.2] Alarm → khoá phân bổ lô liên quan (chờ Q23),12,BE1,sub-task,,Todo
+F-TMP-04,issue,E09,E09,[F-TMP-04] Quản lý deviation case,96,BE1,,,Todo
+F-TMP-05,issue,E09,E09,[F-TMP-05] Kiểm tra đầy đủ hồ sơ HACCP theo nhịp,96,BE1,,,Todo
+F-TMP-06,issue,E09,E09,[F-TMP-06] Sổ HACCP hằng ngày & review,48,BE1,,,Todo
+F-TMP-07,issue,E09,E09,[F-TMP-07] Đóng gói hồ sơ HACCP tháng,48,BE1,,,Todo
+F-TRC-01,issue,E10,E10,"[F-TRC-01] Lane gạo: transaction ID, SL, ngày, đối tác, nơi sản xuất",19,BE2,,,Todo
+F-TRC-02,issue,E10,E10,[F-TRC-02] Lane bò: mã cá thể 10 số xuyên suốt,19,BE2,,,Todo
+F-TRC-03,issue,E10,E10,[F-TRC-03] Lane nội bộ: lô nội bộ & liên kết đối tác có cấu trúc,48,BE2,,,Todo
+F-TRC-04,issue,E10,E10,[F-TRC-04] Tra cứu truy xuất xuôi/ngược,38,BE2,,,Todo
+F-TRC-05,issue,E10,E10,[F-TRC-05] Recall case & đối soát số lượng,96,BE2,,,Todo
+F-TRC-06,issue,E10,E10,[F-TRC-06] Tạo thông báo thu hồi có phiên bản & duyệt,48,BE2,,,Todo
+F-RPT-01,issue,E11,E11,[F-RPT-01] 12 báo cáo vận hành,176,FE1,,,Todo
+F-RPT-02,issue,E11,E11,[F-RPT-02] Đo lường KPI baseline,96,FE1,,,Todo
+F-RPT-03,issue,E11,E11,[F-RPT-03] Xuất bằng chứng kiểm toán có manifest checksum,96,FE1,,,Todo
+F-RPT-04,issue,E11,E11,[F-RPT-04] Báo cáo đối soát cuối ngày,48,FE1,,,Todo
+F-INT-01,issue,E12,E12,[F-INT-01] Tích hợp ERP qua SFTP (CSV UTF-8),96,BE1,,,Todo
+F-INT-02,issue,E12,E12,[F-INT-02] Giám sát job tích hợp,48,BE1,,,Todo
+F-INT-03,issue,E12,E12,"[F-INT-03] Lưu trữ, retention & legal hold",96,BE1,,,Todo
+F-MIG-01,issue,E13,E13,[F-MIG-01] Profiling & mapping dữ liệu nguồn,96,BE2,,,Todo
+F-MIG-02,issue,E13,E13,[F-MIG-02] Load & đối soát có lineage,96,BE2,,,Todo
+F-MIG-03,issue,E13,E13,[F-MIG-03] Di chuyển ảnh POD cũ theo hash,48,BE2,,,Todo
+Q-01,issue,E08,E08,"[Q-01] Làm rõ: có áp dụng ngoại lệ giờ lái (đường dài, nghỉ chia, 2 tài xế, phà)? (Q15)",2,PL,clarify;driver-hours-2024,Sprint 1,Done
+Q-02,issue,E08,E08,[Q-02] Làm rõ: nguồn số dư giờ tháng/năm của tài xế tại go-live (Q18),2,PL,clarify;driver-hours-2024,Sprint 1,Todo
+Q-03,issue,E05,E05,[Q-03] Làm rõ: vi phạm cửa sổ giao có cho override có phê duyệt không? (Q10),2,PL,clarify,,Todo
+Q-04,issue,E09,E09,[Q-04] Làm rõ: thời điểm cách ly lô khi có alarm (Q23),2,PL,clarify,,Todo
+Q-05,issue,E07,E07,[Q-05] Làm rõ: ma trận bằng chứng POD theo từng khách (Q14),2,PL,clarify,,Todo
+N-01,issue,E14,E14,[N-01] Môi trường dev/test/UAT/prod + CI/CD + chạy test domain lib,120,QA1,nfr,,Todo
+N-02,issue,E14,E14,[N-02] Load test 80 CCU và truy xuất 3 năm,120,QA1,nfr,,Todo
+N-03,issue,E14,E14,"[N-03] Bảo mật: threat model, SBOM, scan",80,QA1,nfr,,Todo
+N-04,issue,E14,E14,[N-04] Accessibility WCAG 2.2 AA,64,QA1,nfr,,Todo
+N-05,issue,E14,E14,[N-05] Restore drill RTO 4h / RPO 15 phút,40,QA1,nfr,,Todo
+N-06,issue,E14,E14,"[N-06] Observability: alert, runbook, correlation ID",40,QA1,nfr,,Todo
+N-07,issue,E14,E14,[N-07] Dời DB sang Tokyo + đặt function region gần DB,16,BE1,nfr,,Todo
