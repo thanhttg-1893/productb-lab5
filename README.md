@@ -1,10 +1,10 @@
 # Product B — Backlog, GitHub Project và báo cáo tiến độ (LAB-5)
 
-**Dự án:** Product B — hệ thống kho lạnh 3 dải nhiệt (khách hư cấu) · **Mã học viên:** [[mã học viên]] · **Đề:** Product B
+**Dự án:** Product B — hệ thống kho lạnh 3 dải nhiệt (khách hư cấu) · **Học viên:** Trần Thị Giang Thanh (GitHub: thanhttg-1893) · **Đề:** Product B
 
 ## Tổng quan
 
-- Backlog break từ bản LAB-4 nộp ngày [[ngày nộp LAB-4]] (folder `specs`: 8 screen spec, business rules, ERD, 9 ADR).
+- Backlog break từ bản LAB-4 nộp ngày [2026/11/27] (folder `specs`: 8 screen spec, business rules, ERD, 9 ADR).
 - PREMISE.md: **có thay đổi** so với LAB-4: 5 thay đổi spec, 5 giả định, 2 hướng chốt.
 - 14 epic · 89 issue · 43 sub-issue.
 - Sprint giả lập đã chạy: **Sprint 1** (2026-11-30 → 2026-12-11).
@@ -13,11 +13,11 @@
 
 | Mục | Link |
 |---|---|
-| Repo (public) | [[https://github.com/<user>/productb-lab5]] |
-| GitHub Project (public) | [[https://github.com/users/<user>/projects/<số>]] |
+| Repo (public) | https://github.com/<user>/productb-lab5]]](https://github.com/thanhttg-1893/productb-lab5) |
+| GitHub Project (public) | https://github.com/users/thanhttg-1893/projects/1 |
 | Báo cáo HTML skill chấm SWP | `swp-report/` (chờ Sun Estimate skill, xem estimate.md) |
 
-Đã mở thử repo và Project bằng cửa sổ ẩn danh: [[ghi ngày đã kiểm]].
+Đã mở thử repo và Project bằng cửa sổ ẩn danh: 2026-11-27.
 
 ## Cấu trúc repo
 
