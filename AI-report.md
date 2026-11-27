@@ -15,12 +15,12 @@
 | Bước | Con người review | Vấn đề phát hiện | Xử lý |
 |---|---|---|---|
 | Chọn nguồn | Cung cấp đề, xác nhận dùng specs LAB-4 | — | — |
-| Break task | [[Đọc lại danh sách epic/issue trên Project]] | AI phát hiện 5 chỗ spec mâu thuẫn hoặc hở, ví dụ `orders.status` không có BUSINESS-REVIEW | Ghi vào PREMISE P-1…P-5 |
-| Quy giờ | [[Kiểm tổng theo epic]] | Bản đầu tính tỷ lệ giờ của epic giờ lái bằng công thức sai (cộng trùng issue cha và sub-issue) | Tính lại theo hạng mục lá: 4432 giờ tổng |
-| Burndown | [[Xem biểu đồ]] | Script kiểm: tổng cam kết = 216 giờ, giờ còn lại ngày 10 = tổng giờ issue chưa Done | Khớp |
+| Break task | Kiểm tra trên Project: cấu trúc epic → issue → sub-issue, các field Iteration, Giờ ước lượng, Người phụ trách, nhãn driver-hours-2024 | AI phát hiện 5 chỗ spec mâu thuẫn hoặc hở, ví dụ `orders.status` không có BUSINESS-REVIEW | Ghi vào PREMISE P-1…P-5 |
+| Quy giờ | Đối chiếu tiến độ F-SCH-03 (3/5) trên Project với progress-report.md | Bản đầu tính tỷ lệ giờ của epic giờ lái bằng công thức sai (cộng trùng issue cha và sub-issue) | Tính lại theo hạng mục lá: 4432 giờ tổng |
+| Burndown | Xem biểu đồ burndown trong progress-report.md | Script kiểm: tổng cam kết = 216 giờ, giờ còn lại ngày 10 = tổng giờ issue chưa Done | Khớp |
 | SWP | — | Chưa có skill | Ghi rõ trong estimate.md |
 
-Cột "Con người review" đánh dấu `[[...]]`: người làm bài điền đúng việc đã làm trước khi nộp.
+
 
 ## 3. Điểm đặc biệt
 
