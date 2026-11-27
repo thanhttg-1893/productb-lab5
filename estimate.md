@@ -6,7 +6,7 @@
 
 | Issue | Skill chấm (Scope × Complexity → SWP) | Bạn chốt | Lý do |
 |---|---|---|---|
-| — | Chưa chạy skill | — | Không tự chọn mẫu thay skill. Khi chạy, ưu tiên kiểm các issue chịu ràng buộc giờ lái 2024 (#[F-SCH-03], #[F-SCH-08]) và phân bổ (#[F-ALC-05]), vì logic nhiều biến dễ bị chấm thấp hơn thực tế |
+| — | Chưa chạy skill | — | Không tự chọn mẫu thay skill. Khi chạy, ưu tiên kiểm các issue chịu ràng buộc giờ lái 2024 (#63, #68) và phân bổ (#48), vì logic nhiều biến dễ bị chấm thấp hơn thực tế |
 
 ## 2. Cách quy ra giờ
 
@@ -29,20 +29,20 @@
 
 | Epic | Số issue | Tổng SWP | Tổng giờ | Ghi chú |
 |---|---|---|---|---|
-| #[E01] Nền tảng, xác thực & phân quyền | 7 (+8 sub-issue) | chờ skill | 270 |  |
-| #[E02] Master & phiên bản chính sách | 8 (+6 sub-issue) | chờ skill | 254 |  |
-| #[E03] Nhập hàng (kiểm hàng nhập) | 7 (+4 sub-issue) | chờ skill | 243 |  |
-| #[E04] Tồn kho & 3 dải nhiệt | 7 (+3 sub-issue) | chờ skill | 311 |  |
-| #[E05] Hạn dùng & phân bổ (日付逆転) | 7 (+6 sub-issue) | chờ skill | 88 |  |
-| #[E06] Xuất hàng (kiểm hàng xuất) | 7 (+4 sub-issue) | chờ skill | 309 |  |
-| #[E07] Giao hàng & POD (app tài xế) | 5 (+0 sub-issue) | chờ skill | 370 |  |
-| #[E08] Lập tuyến & giới hạn giờ lái xe tải 2024 | 10 (+10 sub-issue) | chờ skill | 499 | Ràng buộc giờ lái 2024 |
-| #[E09] Nhiệt độ & HACCP | 8 (+2 sub-issue) | chờ skill | 444 |  |
-| #[E10] Truy xuất & thu hồi | 6 (+0 sub-issue) | chờ skill | 268 |  |
-| #[E11] Báo cáo & kiểm toán | 4 (+0 sub-issue) | chờ skill | 416 |  |
-| #[E12] Tích hợp & lưu trữ | 3 (+0 sub-issue) | chờ skill | 240 |  |
-| #[E13] Di chuyển dữ liệu | 3 (+0 sub-issue) | chờ skill | 240 |  |
-| #[E14] NFR, kiểm thử & vận hành | 7 (+0 sub-issue) | chờ skill | 480 |  |
+| #1 Nền tảng, xác thực & phân quyền | 7 (+8 sub-issue) | chờ skill | 270 |  |
+| #2 Master & phiên bản chính sách | 8 (+6 sub-issue) | chờ skill | 254 |  |
+| #3 Nhập hàng (kiểm hàng nhập) | 7 (+4 sub-issue) | chờ skill | 243 |  |
+| #4 Tồn kho & 3 dải nhiệt | 7 (+3 sub-issue) | chờ skill | 311 |  |
+| #5 Hạn dùng & phân bổ (日付逆転) | 7 (+6 sub-issue) | chờ skill | 88 |  |
+| #6 Xuất hàng (kiểm hàng xuất) | 7 (+4 sub-issue) | chờ skill | 309 |  |
+| #7 Giao hàng & POD (app tài xế) | 5 (+0 sub-issue) | chờ skill | 370 |  |
+| #8 Lập tuyến & giới hạn giờ lái xe tải 2024 | 10 (+10 sub-issue) | chờ skill | 499 | Ràng buộc giờ lái 2024 |
+| #9 Nhiệt độ & HACCP | 8 (+2 sub-issue) | chờ skill | 444 |  |
+| #10 Truy xuất & thu hồi | 6 (+0 sub-issue) | chờ skill | 268 |  |
+| #11 Báo cáo & kiểm toán | 4 (+0 sub-issue) | chờ skill | 416 |  |
+| #12 Tích hợp & lưu trữ | 3 (+0 sub-issue) | chờ skill | 240 |  |
+| #13 Di chuyển dữ liệu | 3 (+0 sub-issue) | chờ skill | 240 |  |
+| #14 NFR, kiểm thử & vận hành | 7 (+0 sub-issue) | chờ skill | 480 |  |
 | **Tổng** | **89** (+43 sub-issue) | — | **4432** (≈ 554 MD) | |
 
 ## 4. So với estimate LAB-1
